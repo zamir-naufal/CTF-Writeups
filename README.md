@@ -1,7 +1,7 @@
 # CTF-Writeups
 Here is a collection of detailed writeups from CTF competitions I participated in with my team.
 
-## IDSECCOF
+## IDSECCOF 2026
 [📄 Read the IDSECCONF CTF Writeup (PDF)](WU_IDSECCONF_2026.pdf)
 
 ## CAC HMSI 2026
